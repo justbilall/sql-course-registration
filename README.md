@@ -47,9 +47,3 @@ ER diaqramında Students və Courses arasında çoxdan-çoxa (M:N) əlaqə Enrol
 - `NOT NULL`, `UNIQUE` və `CHECK` məhdudiyyətləri istifadə olunur.
 - `enrollments` cədvəlinin mürəkkəb PRIMARY KEY-i eyni tələbənin eyni kursa eyni semestrdə iki dəfə yazılmasına imkan vermir.
 - Nümunə məlumatlarda iki fərqli semestr və tələb olunan minimum saylardan artıq qeydiyyat var.
-
-## Git qeydi
-
-Tapşırıq ən azı 6 mənalı commit-in ən azı 3 fərqli gündə edilməsini tələb edir. Commit tarixlərini saxtalaşdırmaq düzgün deyil. Bu qovluqdan GitHub repozitoriyası yaradarkən real iş mərhələlərinə uyğun commit edin; son tarixə qədər bir gündə yaradılan commit-lər 3 fərqli gün şərtini əvəz etmir.
-
-GitHub repozitoriyasının linkini təqdim etməzdən əvvəl onu incognito pəncərədə açaraq müəllim üçün əlçatan olduğunu yoxlayın.
